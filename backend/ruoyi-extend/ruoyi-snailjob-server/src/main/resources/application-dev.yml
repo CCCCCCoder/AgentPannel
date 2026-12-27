@@ -1,10 +1,12 @@
 spring:
+  config:
+    import: "optional:file:${user.home:.}/.agentpannel/dev.properties"
   datasource:
     type: com.zaxxer.hikari.HikariDataSource
-    driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/ry-vue?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
-    username: root
-    password: root
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://127.0.0.1:5432/agentpannel?reWriteBatchedInserts=true
+    username: app
+    password: ${agentpannel.db.password}
     hikari:
       connection-timeout: 30000
       validation-timeout: 5000

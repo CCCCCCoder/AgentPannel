@@ -11,6 +11,9 @@
   },
   "type": "module",
   "scripts": {
+    "dev:p1": "vite serve --config vite.p1.config.ts",
+    "build:p1": "vite build --config vite.p1.config.ts",
+    "test:p1": "vitest run --config vitest.p1.config.ts",
     "build": "vite build --mode production",
     "build:dev": "vite build --mode development",
     "build:prod": "vite build --mode production",

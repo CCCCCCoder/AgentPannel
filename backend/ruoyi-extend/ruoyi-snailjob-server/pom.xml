@@ -12,6 +12,12 @@
     <artifactId>ruoyi-snailjob-server</artifactId>
 
     <dependencies>
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
         <!-- SnailJob 服务端 -->
         <dependency>
             <groupId>com.aizuda</groupId>

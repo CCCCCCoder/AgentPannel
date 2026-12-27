@@ -1,0 +1,29 @@
+server:
+  address: 127.0.0.1
+  port: 18087
+  error:
+    whitelabel:
+      enabled: false
+spring:
+  main:
+    banner-mode: off
+  web:
+    resources:
+      add-mappings: false
+  webflux:
+    multipart:
+      enabled: false
+agentpannel:
+  data-dir: ${APP_DATA_DIR:./var/p1}
+  model-mode: ${APP_MODEL_MODE:fixture}
+  security:
+    allowed-host: 127.0.0.1:18087
+    allowed-origins:
+      - http://127.0.0.1:18087
+    dev-origin-allowed: false
+  sse:
+    heartbeat-ms: 15000
+logging:
+  level:
+    root: WARN
+    local.agentpannel: INFO
